@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">avatest</string>
+    <string name="submit">Enviar</string>
+    <string name="form_valid">Formulario valido</string>
+    <string name="form_invalid">Formulario no valido</string>
+</resources>
