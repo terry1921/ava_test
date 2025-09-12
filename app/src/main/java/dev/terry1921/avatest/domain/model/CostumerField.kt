@@ -13,7 +13,7 @@ data class CostumerField(
     val group: String,
     val visible: Boolean,
     val order: Int,
-    val maxLength: Int,
+    val maxLength: Int?,
     val type: FieldType,
     val newline: Boolean,
     val hideTitle: Boolean,

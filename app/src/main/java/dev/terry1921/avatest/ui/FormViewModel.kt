@@ -65,7 +65,7 @@ class FormViewModel @Inject constructor(
         if (field.req && value.isBlank()) {
             return "This field is required"
         }
-        field.maxLength.let {
+        field.maxLength?.let {
             if (value.length > it) {
                 return "Maximum length is $it"
             }

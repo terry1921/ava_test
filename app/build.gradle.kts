@@ -66,6 +66,7 @@ dependencies {
 
     implementation(libs.hilt.android)
     implementation(libs.androidx.material3)
+    implementation(libs.ui.test.junit4)
     ksp(libs.hilt.compiler)
 
     implementation(libs.androidx.lifecycle.runtime.ktx)
@@ -98,4 +99,5 @@ dependencies {
     androidTestImplementation(platform(libs.compose.bom))
     debugImplementation(libs.compose.ui.tooling)
     debugImplementation(libs.androidx.ui.test.manifest)
+    testImplementation(libs.kotlinx.coroutines.test)
 }
